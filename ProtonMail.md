@@ -49,6 +49,8 @@ The company's first tagline is "Secure email based in Switzerland." This leads m
 
 My frustration here does not, of course, stem from a dislike of Switzerland or the Swiss Alps. It is that ProtonMail replaced necessary instructions regarding the safe and correct operation of their product with pictures of Swiss mountains. They want to hand-wave the actual important things to say instead, "You have security 'cause of Swiss privacy laws and no cop will enter a mountain? Also we are smart, like, CERN smart! So we got this."
 
+Moreover, in September of 2021, [ProtonMail was revealed to have been logging the IP addresses of climate activists who used their service](https://arstechnica.com/information-technology/2021/09/privacy-focused-protonmail-provided-a-users-ip-address-to-authorities/). The climate activists were later arrested by police, who used the information they obtained from ProtonMail's logs to justify the arrests. Logging IP addresses of users directly contradicted one of ProtonMail's marketing boasts, and ProtonMail has since (belatedly) removed that specific boast from their marketing pages.
+
 # ProtonMail's reliance on legality in place of technicality
 
 The hand-waving goes further. In their marketing material, ProtonMail asserts that "messages are encrypted at all times," and that what little user data they do have is further protected by Swiss laws. I'm sure that citing the Swiss Federal Data Protection Act (DPA) and the Swiss Federal Data Protection Ordinance (DPO) is intended to be reassuring, but to a well-informed reader, this kind of language is very scary.
