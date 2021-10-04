@@ -10,6 +10,7 @@ Similar services, called *email relay services* or *email aliasing services* als
 
 * [List of disposable email services](#list-of-disposable-email-services)
 * [List of email aliasing services](#list-of-email-aliasing-services)
+* [List of email sending services](#list-of-email-sending-services)
 
 # List of disposable email services
 
@@ -28,3 +29,7 @@ Similar services, called *email relay services* or *email aliasing services* als
 
 * [Firefox Relay](https://relay.firefox.com/) - Mozilla Firefox Web browser extension that provides one-click email alias generation backed by the email associated with your Firefox account.
 * [RiseUp.net](https://riseup.net/email) - Long-running Ⓐutonomous tech collective providing a suite of free hosted services, including free (by invitation) email hosting with support for unlimited email aliases.
+
+# List of email sending services
+
+* [Anonymailer.net](http://anonymailer.net/) - Online Web tool for sending "prank" (fake) emails. Use [Tor](https://torproject.org/) or risk your IP address being logged.
