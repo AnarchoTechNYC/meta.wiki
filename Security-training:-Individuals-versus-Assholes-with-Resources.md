@@ -97,3 +97,4 @@ Before you dive too deeply into this practice material, you should first explore
   * Install and enable the [1.1.1.1](https://1.1.1.1/) app for DNS-over-TLS or DNS-over-HTTPS support on Android and iOS devices.
 * If you use the Chrome Web browser, [enable strict site isolation](https://support.google.com/chrome/answer/7623121?hl=en).
 * Use a client-side encryption tool ([Cryptomator](https://cryptomator.org/), etc.) for storing your files in cloud services such as Google Drive or Dropbox.
+* If running Windows, [disable the Windows Platform Binary Table (WPBT)](https://github.com/Jamesits/dropWPBT#from-windows) by [making a registry edit](https://grc.sc/926) that turns off this insecure feature.
